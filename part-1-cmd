@@ -1,0 +1,1 @@
+docker run -it -d -p 9393:9300 --env CSVSERVER_BORDER=Orange --platform linux/amd64 -v /Users/joseletkdevasia/infracloud-test/solution/infracloud-test/inputFile:/csvserver/inputdata --name csvserver infracloudio/csvserver:latest
