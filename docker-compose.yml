@@ -1,3 +1,4 @@
+version: "3"
 
 services:
  csvserver:
@@ -10,3 +11,10 @@ services:
    - CSVSERVER_BORDER=Orange
    volumes:
    - ./inputFile:/csvserver/inputdata
+ prometheus:
+  image: e6a58b4466f5
+  container_name: prometheus
+  ports:
+  - "9090:9090"
+  volumes:
+  - ./prometheus.yml:/etc/prometheus/prometheus.yml
