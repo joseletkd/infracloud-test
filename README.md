@@ -49,3 +49,8 @@ docker run -it -d -p 9393:9300 --env CSVSERVER_BORDER=Orange --platform linux/am
 
 curl http://localhost:9393
 ```
+
+7.Created docker-compose.yaml file and ran the application with docker-compose up
+
+8.Added Prometheus container (prom/prometheus:v2.22.0) to the docker-compose.yml file and configured to collect data from application csvserver:9300
+
