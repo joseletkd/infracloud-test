@@ -7,7 +7,9 @@ This is a Private Repository for Infracloud Assesment test
 1.Pulled the container image and tried running the image.
 
 ```
-docker pull infracloudio/csvserver:latest docker run -d --platform linux/amd64 --rm --name infracloudio infracloudio/csvserver:latest
+docker pull infracloudio/csvserver:latest 
+
+docker run -d --platform linux/amd64 --rm --name infracloudio infracloudio/csvserver:latest
 ```
 2.Observed that the container is failing. The container was getting failed due to the absence of /csvserver/inputdata.
 
