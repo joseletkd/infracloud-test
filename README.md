@@ -14,7 +14,8 @@ docker run -d --platform linux/amd64 --rm --name infracloudio infracloudio/csvse
 2.Observed that the container is failing. The container was getting failed due to the absence of /csvserver/inputdata.
 
 ```
-docker logs 31e4da2f9c8e 2022/01/29 15:18:40 error while reading the file "/csvserver/inputdata": open /csvserver/inputdata: no such file or directory
+docker logs 31e4da2f9c8e 2022/01/29 
+15:18:40 error while reading the file "/csvserver/inputdata": open /csvserver/inputdata: no such file or directory
 ```
 3.Created a bash script "gencsv.sh" to generate the file "inputFile" for displaying random numbers with indices and mounted as "/csvserver/inputdata" in the conatiner which resolved the error.
 
