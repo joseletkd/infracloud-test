@@ -39,7 +39,8 @@ csvserver]# netstat -nltp Active Internet connections (only servers) Proto Recv-
 Stopped and deleted the container.
 
 ```
-docker stop csvserver docker rm csvserver
+docker stop csvserver 
+docker rm csvserver
 ```
 
 6.Ran the container again with host port mapping to 9393 and environmental variable and checked the output.
